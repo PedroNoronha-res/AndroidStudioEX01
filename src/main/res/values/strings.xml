@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EXAndroid01</string>
+    <string name="gasolina">Gasolina (l)</string>
+    <string name="etanol"> Etanol (l)</string>
+    <string name="calcular"> Calcular </string>
+    <string name="Resposta"> Resposta: </string>
+</resources>
